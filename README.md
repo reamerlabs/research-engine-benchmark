@@ -4,7 +4,7 @@ Backtrader, NautilusTrader, QuantConnect LEAN and Reamer Research: the same
 strategies on the same data, on one AMD EPYC 9575F. This repository holds the
 runners, the raw results and the script that rebuilds every table.
 
-Reamer Research is now a quant workstation built on a high-performance C++
+Reamer Research is now an AI-driven research, backtesting, and live trading workstation built on a high-performance C++
 core: describe a strategy in plain English, and your AI agent writes it,
 backtests it and shows you every trade
 ([reamerlabs.com/products/reamer-research](https://reamerlabs.com/products/reamer-research)).
