@@ -206,12 +206,12 @@ $PY code/bench_runners/build_portfolio_dataset.py data/base.bin 35064 10 data/p1
 $PY code/bench_runners/reamer_portfolio_runner.py data/p10 10 realistic
 ```
 
-Without a licence the engine runs in Evaluation Mode: one ticker, over at most
-30 days of bars or 50,000 bars per backtest. The published tiers are larger,
-so they stop with an evaluation-limit message that names the limit. To try
-the runners on the free download, build a tier that fits, such as
-`build_dataset.py data/base.bin 2000 data/t2000.bin bin` (about 21 days of the
-synthetic series). A [Reamer Research licence](https://reamerlabs.com/pricing)
+Without a licence the engine runs in Evaluation Mode: one ticker, at most
+1,000 bars per backtest. The published tiers are larger, so they stop with an
+evaluation-limit message that names the limit. To try the runners on the free
+download, build a tier that fits, such as
+`build_dataset.py data/base.bin 1000 data/t1000.bin bin` (about 10 days of the
+synthetic 15-minute series). A [Reamer Research licence](https://reamerlabs.com/pricing)
 removes the limits.
 
 ## What is here

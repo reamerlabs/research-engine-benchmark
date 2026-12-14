@@ -7,8 +7,8 @@ Usage: reamer_runner.py <bin_path> <minimal|realistic>
 
 Needs the Reamer Research kit's wheel (4.10.0 or later):
   pip install <kit>/python/reamer_research-*.whl
-Without a licence the engine runs in Evaluation Mode (one ticker, at most 30
-days of bars or 50,000 bars), which raises rr.EvaluationLimit on the
+Without a licence the engine runs in Evaluation Mode (one ticker, at most
+1,000 bars per backtest), which raises rr.EvaluationLimit on the
 published tiers; a licence removes the limits.
 
 Updated 2026-11-20 for the 4.10+ package. The published results were produced
