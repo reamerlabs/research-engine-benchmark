@@ -4,9 +4,9 @@ Backtrader, NautilusTrader, QuantConnect LEAN and Reamer Research: the same
 strategies on the same data, on one AMD EPYC 9575F. This repository holds the
 runners, the raw results and the script that rebuilds every table.
 
-Reamer Research is now an AI-driven research, backtesting, and live trading workstation built to trade a quarter
-of a million assets at once: describe a strategy in plain English, and your AI agent writes it,
-backtests it and shows you every trade
+Reamer Research is now an AI trading app for building, testing and running your
+own trading bot: describe a strategy in plain English, AI writes it, you test it
+on years of data, then run it live at your own broker with your own limits
 ([reamerlabs.com/products/reamer-research](https://reamerlabs.com/products/reamer-research)).
 The engine measured here is its C++ core, which traders who write their
 own code use directly with `pip install reamer-py` or the one-header C++ wrapper.
@@ -207,12 +207,13 @@ $PY code/bench_runners/reamer_portfolio_runner.py data/p10 10 realistic
 ```
 
 Without a licence the engine runs in Evaluation Mode: one ticker, at most
-1,000 bars per backtest. The published tiers are larger, so they stop with an
+500 bars per backtest. The published tiers are larger, so they stop with an
 evaluation-limit message that names the limit. To try the runners on the free
 download, build a tier that fits, such as
-`build_dataset.py data/base.bin 1000 data/t1000.bin bin` (about 10 days of the
+`build_dataset.py data/base.bin 500 data/t500.bin bin` (about 5 days of the
 synthetic 15-minute series). A [Reamer Research licence](https://reamerlabs.com/pricing)
-removes the limits.
+removes the limits, and so does the free 14-day trial, started in the
+[app](https://reamerlabs.com/download).
 
 ## What is here
 
