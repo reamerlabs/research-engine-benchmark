@@ -4,9 +4,10 @@ Backtrader, NautilusTrader, QuantConnect LEAN and Reamer Research: the same
 strategies on the same data, on one AMD EPYC 9575F. This repository holds the
 runners, the raw results and the script that rebuilds every table.
 
-Reamer Research is now an AI trading app for building, testing and running your
-own trading bot: describe a strategy in plain English, AI writes it, you test it
-on years of data, then run it live at your own broker with your own limits
+Reamer Research is an AI-driven research, backtesting, and live trading
+workstation, built for chart traders who have a setup of their own. Describe
+your setup in plain English. AI tests it on years of prices with your real
+costs, then trades it live at your broker
 ([reamerlabs.com/products/reamer-research](https://reamerlabs.com/products/reamer-research)).
 The engine measured here is its C++ core, which traders who write their
 own code use directly with `pip install reamer-py` or the one-header C++ wrapper.
